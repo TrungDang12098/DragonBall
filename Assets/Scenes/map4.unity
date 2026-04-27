@@ -1496,8 +1496,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 26.140015, y: -94.639984}
-  m_SizeDelta: {x: -113.56, y: -214.52}
+  m_AnchoredPosition: {x: 28, y: -87.035}
+  m_SizeDelta: {x: -161.33, y: -321}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &733245066
 MonoBehaviour:
@@ -1835,6 +1835,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 784631149}
     - target: {fileID: 5012364832124858774, guid: 10262834d76b06c40a45e5e4ab8c90a1, type: 3}
+      propertyPath: maxHealth
+      value: 700
+      objectReference: {fileID: 0}
+    - target: {fileID: 5012364832124858774, guid: 10262834d76b06c40a45e5e4ab8c90a1, type: 3}
       propertyPath: deathSound
       value: 
       objectReference: {fileID: 8300000, guid: 43069c879b9c0ad44b711cb337544461, type: 3}
@@ -2010,7 +2014,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21a964fad6208e049b31c560f973280d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 100
+  maxHealth: 300
   healthBarSlider: {fileID: 652870668}
   healthBarCanvas: {fileID: 652870666}
   takeDamageSound: {fileID: 8300000, guid: c51cdcf8f6aa7724f8d3cf6c6ac872e3, type: 3}
@@ -2368,7 +2372,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 7.67
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -2867,8 +2871,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 33.51996, y: -94.63901}
-  m_SizeDelta: {x: -128.32, y: -214.52}
+  m_AnchoredPosition: {x: 52, y: -94}
+  m_SizeDelta: {x: -187.03, y: -334.93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1526925080
 MonoBehaviour:

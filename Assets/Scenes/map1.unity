@@ -1430,7 +1430,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 6
+  orthographic size: 8.7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1764,7 +1764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21a964fad6208e049b31c560f973280d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 100
+  maxHealth: 200
   healthBarSlider: {fileID: 1845878307}
   healthBarCanvas: {fileID: 1845878305}
   takeDamageSound: {fileID: 8300000, guid: 9694c59647fd89e41acca3041f46e5c8, type: 3}
@@ -2490,6 +2490,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 251486704}
     - target: {fileID: 5012364832124858774, guid: 10262834d76b06c40a45e5e4ab8c90a1, type: 3}
+      propertyPath: maxHealth
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 5012364832124858774, guid: 10262834d76b06c40a45e5e4ab8c90a1, type: 3}
       propertyPath: deathSound
       value: 
       objectReference: {fileID: 8300000, guid: 43069c879b9c0ad44b711cb337544461, type: 3}
@@ -2710,8 +2714,48 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3768498058652579809, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5016363215707314445, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -242.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 5016363215707314445, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -361.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5016363215707314445, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 5016363215707314445, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -109
+      objectReference: {fileID: 0}
+    - target: {fileID: 5496742884016370421, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -233.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 5496742884016370421, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -344.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 5496742884016370421, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 25.694996
+      objectReference: {fileID: 0}
+    - target: {fileID: 5496742884016370421, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -100.55999
+      objectReference: {fileID: 0}
     - target: {fileID: 5862671618870360778, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
       propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6313606035163460758, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
+      propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6462277385308077665, guid: ad15d04d8ef6b514a85dcca7a3d9981b, type: 3}
